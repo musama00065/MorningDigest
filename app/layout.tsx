@@ -12,6 +12,11 @@ export const metadata: Metadata = {
     "Daily automated briefing synthesizing 25+ RSS news feeds across AI, Tech, World Markets, and Trending topics powered by Gemini AI.",
   keywords: ["AI News", "Morning Briefing", "Tech Digest", "Gemini AI", "Daily Executive Briefing"],
   authors: [{ name: "Morning Digest Bot" }],
+  icons: {
+    icon: "/icon.png",
+    shortcut: "/icon.png",
+    apple: "/icon.png",
+  },
 };
 
 export default function RootLayout({
